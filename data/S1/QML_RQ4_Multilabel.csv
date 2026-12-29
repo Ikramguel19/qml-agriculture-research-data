@@ -1,0 +1,66 @@
+﻿ID,Study-level applications,Number of labels,Review status,Coding note,Evidence,Agricultural worker activity classification,"Crop identification, selection and variety classification",Resource management,Crop stress detection,Crop yield and production prediction,Farm profit prediction,Land cover and vegetation monitoring,Pest and weed detection,Plant disease detection and prediction,Plant nutrient deficiency detection,Plant propagation,Product quality and grading,Sensor stream monitoring,Soil and water assessment,Autonomous farm navigation
+S1,Plant disease detection and prediction,1,Preliminary,Abstract specifies disease detection alongside health prediction.,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S7,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S9,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S11,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S18,Resource management,1,Check full text,Resource allocation is explicit. Yield appears as an outcome. Separate yield prediction task unclear.,Title and corpus abstract,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+S20,Sensor stream monitoring,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0
+S21,Crop yield and production prediction | Resource management,2,Preliminary,Yield prediction and fertilizer optimization with QNN and ant colony optimization.,Title and corpus abstract,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0
+S24,Pest and weed detection,1,Preliminary,Crop versus weed distinction counted once as weed detection. No crop species classification established.,Title and corpus abstract,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+S26,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S29,Crop yield and production prediction | Farm profit prediction,2,Preliminary,Predicts both yield and profit. Disease status is an input.,Title and corpus abstract,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+S32,"Crop identification, selection and variety classification",1,Preliminary,,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+S33,Resource management,1,Preliminary,,Title and corpus abstract,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+S36,Soil and water assessment,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+S37,Land cover and vegetation monitoring,1,Preliminary,Bare soil mapped as a surface cover class.,Title and corpus abstract,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+S38,"Crop identification, selection and variety classification",1,Preliminary,Crop classification and prediction. Yield is not specified as the target.,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+S39,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S40,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S42,Resource management,1,Preliminary,,Title and corpus abstract,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+S43,Plant disease detection and prediction | Resource management,2,Preliminary,Rice diagnosis plus nutrient and pesticide recommendations from downstream logic.,Title and corpus abstract,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0
+S44,"Crop identification, selection and variety classification",1,Preliminary,,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+S50,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S51,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S52,"Crop identification, selection and variety classification",1,Preliminary,,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+S54,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S60,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S63,Pest and weed detection,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+S64,Plant disease detection and prediction,1,Preliminary,Disease detection within a mechanization framework.,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S67,Crop yield and production prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+S69,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S70,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S76,,0,Unspecified,Unresolved. Yield records are inputs or data sources without a clear target.,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+S78,Plant propagation,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+S79,Product quality and grading,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+S81,Crop stress detection | Resource management,2,Preliminary,Stress classification via VQC and irrigation scheduling via QAOA. Simulation study.,Title and corpus abstract,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0
+S82,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S83,Plant disease detection and prediction,1,Preliminary,Weed optimization is an algorithm name.,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S85,Plant disease detection and prediction | Pest and weed detection | Plant nutrient deficiency detection,3,Check full text,"Leaf classes include disease, insect attack and nutrient deficiencies. Provisional because the abstract gives inconsistent crop descriptions and describes a scale-up analysis.",Title and corpus abstract,0,0,0,0,0,0,0,1,1,1,0,0,0,0,0
+S87,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S88,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S89,Soil and water assessment | Plant disease detection and prediction | Autonomous farm navigation,3,Preliminary,Soil prediction attributed to QML. Disease detection is a system outcome and navigation uses neuro-symbolic AI.,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1
+S90,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S92,Product quality and grading,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+S93,Land cover and vegetation monitoring,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+S95,Pest and weed detection,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+S99,Land cover and vegetation monitoring,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+S104,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S105,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+S106,"Crop identification, selection and variety classification",1,Preliminary,,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+S109,Crop yield and production prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+S110,,0,Unspecified,General IoT framework. No specific task identified.,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+S112,Resource management,1,Preliminary,,Title and corpus abstract,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+S116,Product quality and grading,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+D1,Crop yield and production prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+D2,Soil and water assessment,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+D4,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+D6,Land cover and vegetation monitoring,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+D7,Plant disease detection and prediction,1,Preliminary,Abstract checked in the publisher PDF.,Title and published abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+D15,Soil and water assessment,1,Preliminary,Soil indices concern soil condition rather than plant deficiency diagnosis.,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+D17,Plant disease detection and prediction,1,Preliminary,Agricultural component only. Also addresses cancer diagnosis.,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+D26,Soil and water assessment | Resource management,2,Preliminary,Soil moisture prediction feeds rule-based irrigation control.,Title and corpus abstract,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0
+D59,Crop yield and production prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+D65,Soil and water assessment,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+D66,"Crop identification, selection and variety classification",1,Preliminary,,Title and corpus abstract,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+D72,Agricultural worker activity classification,1,Preliminary,,Title and corpus abstract,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+I17,Plant disease detection and prediction,1,Preliminary,,Title and corpus abstract,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
