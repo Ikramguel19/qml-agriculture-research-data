@@ -34,7 +34,7 @@ for k, r in excluded.items():
     check(all(r[f] == corpus[k][f] for f in ('Relevance_Class',)), k)
 print('Screening: 224 unique records, 92 retained, 132 excluded. S2 matches.')
 
-# Figure 3 uses the seven mutually exclusive membership regions.
+# Figure 4 uses the seven mutually exclusive membership regions.
 names = ['Scopus', 'Dimensions', 'IEEE_Xplore']
 groups = {}
 for row in rows('overlap_counts.csv'):
@@ -68,25 +68,25 @@ core = {k for k,r in corpus.items() if r['Relevance_Class']=='A'}
 tables = {'Application':index('S1/QML_RQ4_Multilabel.csv'),
           'Model or framework':index('S1/QML_RQ4_Methods_Updated.csv')}
 check(all(set(t)==core for t in tables.values()), 'S1 core IDs')
-totals = rows('S1/Figure_9_counts.csv')
-check(len(totals)==25, 'Figure 9 categories')
+totals = rows('S1/Figure_14_counts.csv')
+check(len(totals)==25, 'Figure 14 categories')
 for r in totals:
     category = r['Category']
     ids = {k for k, row in tables[r['Dimension']].items() if row[category]=='1'}
     check(ids == set(r['Study IDs'].split()) and len(ids)==int(r['Distinct studies'])
           and round(100*len(ids)/len(core),2)==float(r['Percent of 65']), category)
-print('Figure 9: all 25 category counts, IDs and percentages match.')
+print('Figure 14: all 25 category counts, IDs and percentages match.')
 pairs = {(r['ID'],r['Application'],r['Method']) for r in rows('S1/RQ4_Pairing_Audit.csv')
          if r['Counted in heatmap']=='1'}
 papers = {k for k,a,m in pairs}
 check(papers <= core and len(papers)==47 and len(pairs)==58, 'Pairing audit')
 expected = Counter((a,m) for k,a,m in pairs)
-grid = index('S1/Figure_10_counts.csv','Application')
+grid = index('S1/Figure_15_counts.csv','Application')
 cells = {(a,m):int(v) for a,r in grid.items() for m,v in r.items() if m!='Application'}
-check(len(cells)==150 and set(expected)<=set(cells), 'Figure 10 dimensions')
+check(len(cells)==150 and set(expected)<=set(cells), 'Figure 15 dimensions')
 for key, n in cells.items():
     check(expected[key]==n, str(key))
-print('Figure 10: all 150 cells match, 58 assignments across 47 studies.')
+print('Figure 15: all 150 cells match, 58 assignments across 47 studies.')
 
 combined = index('S1/QML_Applications_and_Methods.csv')
 check(set(combined)==core, 'Combined classification IDs')
@@ -97,7 +97,7 @@ for k, r in combined.items():
     check(r['Agricultural application domains']==app['Study-level applications']
           and r['QML models or frameworks']==model['Model or framework']
           and r['Quantum components']==model['Component']
-          and r['Figure 10 pairs']==' | '.join(links)
+          and r['Figure 15 pairs']==' | '.join(links)
           and int(r['Pair count'])==len(links), 'Combined classification '+k)
 print('Combined classification: 65 studies checked against S1 and the corpus.')
 
